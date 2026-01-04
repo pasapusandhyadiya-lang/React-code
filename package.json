@@ -1,0 +1,21 @@
+{
+  "name": "react-code",
+  "version": "1.0.0",
+  "private": true,
+  "description": "React project using Parcel",
+  "author": "Pasapu Sandhya Diya",
+  "license": "ISC",
+  "type": "commonjs",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html"
+  },
+  "devDependencies": {
+    "coffee-script": "^1.3.3",
+    "parcel": "^2.16.3"
+  },
+  "dependencies": {
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  }
+}
